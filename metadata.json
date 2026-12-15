@@ -1,0 +1,6 @@
+{
+  "name": "LIFEOS AI - Everyday Life Assistant",
+  "description": "A premium, mobile-first AI-powered everyday life assistant for organizing tasks, solving problems, managing notes, and drafting documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

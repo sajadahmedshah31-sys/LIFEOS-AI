@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', serif, Georgia, Cambria, 'Times New Roman', Times;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Ivory Luxury Light Palette */
+    --color-ivory-bg: #FAF9F6;
+    --color-panel: #FFFFFF;
+    --color-text-primary: #20242C;
+    --color-text-secondary: #687080;
+    --color-gold-accent: #C5A059;
+    --color-gold-dark: #8C6D2B;
+    --color-accent-soft: #F0E8D8;
+    --color-border: #E8E4DC;
+    --color-border-subtle: #F0ECE4;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF9F6;
+  }
+
+  body {
+    background-color: #FAF9F6;
+    color: #20242C;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(197, 160, 89, 0.25);
+    color: #20242C;
+  }
+
+  /* Accessible focus indicators */
+  :focus-visible {
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom Ivory scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D2C4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4BCAB;
+}
+
+/* Ivory Luxury Card with soft ambient shadow and delicate border */
+.ivory-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E4DC;
+  box-shadow: 0 1px 3px rgba(32, 36, 44, 0.03), 0 4px 16px -2px rgba(32, 36, 44, 0.02);
+}
+
+.ivory-card-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ivory-card-hover:hover {
+  border-color: #C5A059;
+  box-shadow: 0 4px 20px -2px rgba(197, 160, 89, 0.12), 0 2px 6px rgba(32, 36, 44, 0.04);
+  transform: translateY(-1px);
+}
+
+/* Gold pinstripe highlight on light surface */
+.gold-pinstripe-light {
+  position: relative;
+}
+
+.gold-pinstripe-light::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #C5A059 0%, rgba(197, 160, 89, 0.3) 100%);
+  border-radius: 9999px;
+}
+
+/* Markdown styling inside AI Assistant and Problem Solver */
+.ai-markdown {
+  color: #20242C;
+  line-height: 1.65;
+}
+
+.ai-markdown h1,
+.ai-markdown h2,
+.ai-markdown h3,
+.ai-markdown h4 {
+  font-family: var(--font-sans);
+  color: #20242C;
+  font-weight: 700;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.ai-markdown h2 {
+  font-size: 1.05rem;
+  border-bottom: 1px solid #F0ECE4;
+  padding-bottom: 0.25rem;
+}
+
+.ai-markdown h3 {
+  font-size: 0.95rem;
+}
+
+.ai-markdown p {
+  margin-bottom: 0.75rem;
+}
+
+.ai-markdown ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.ai-markdown ol {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.ai-markdown li {
+  margin-bottom: 0.25rem;
+}
+
+.ai-markdown strong {
+  color: #101217;
+  font-weight: 600;
+}
+
+.ai-markdown code:not(pre code) {
+  font-family: var(--font-mono);
+  background-color: #F0ECE4;
+  color: #8C6D2B;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.ai-markdown pre {
+  background-color: #1A1D24;
+  color: #F8FAFC;
+  padding: 0.85rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-markdown pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
